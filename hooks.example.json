@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "timeout": 5,
+            "statusMessage": "Preparing Super Prompt",
+            "command": "& '<PYTHON_EXE>' '<CODEX_HOME>\\hooks\\super-prompt\\super_prompt.py' --skill-root '<PROFILE>\\.agents\\skills\\super-prompt'"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+outputs/
+tests/.fixtures/
+evaluations/results.md
+install-receipt.json
+hooks.json
+.DS_Store

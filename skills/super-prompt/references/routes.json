@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "modes": [
+    {"id": "standard", "prefix": "Super prompt:", "aliases": ["/super prompt"]},
+    {"id": "fast", "prefix": "Super prompt fast:", "aliases": ["/super prompt fast"]},
+    {"id": "autonomous", "prefix": "Super prompt autonomous:", "aliases": ["/super prompt autonomous"]},
+    {"id": "safe", "prefix": "Super prompt safe:", "aliases": ["/super prompt safe"]},
+    {"id": "review", "prefix": "Super prompt review:", "aliases": ["/super prompt review"]},
+    {"id": "fix", "prefix": "Super prompt fix:", "aliases": ["/super prompt fix"]}
+  ]
+}

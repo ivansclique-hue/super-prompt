@@ -1,0 +1,7 @@
+interface:
+  display_name: "Super Prompt"
+  short_description: "Turn rough ideas into executable goals"
+  default_prompt: "Use $super-prompt to help me turn this rough idea into a detailed execution goal:"
+
+policy:
+  allow_implicit_invocation: true
